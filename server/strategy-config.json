@@ -1,0 +1,16 @@
+{
+  "capital": 100000,
+  "maxRiskPerTradePct": 5,
+  "symbols": [
+    {
+      "symbol": "FTNT",
+      "exchange": "SMART",
+      "currency": "USD",
+      "buyThresh": 0.03,
+      "sellThresh": 0.0175,
+      "maxTradesPerDay": 2,
+      "cooldownBars": 0,
+      "allocationPct": 1
+    }
+  ]
+}

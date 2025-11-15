@@ -1,0 +1,21 @@
+{
+  "version": 11,
+  "symbol": "ACN",
+  "mode": "long",
+  "equity": 60169.980002000004,
+  "entryPrice": 0,
+  "shares": 0,
+  "tradeCounter": 5,
+  "pendingExitQty": 0,
+  "currentOcaGroup": "",
+  "params": {
+    "x": 2,
+    "y": 2,
+    "multiple": 1,
+    "bucketMins": 1,
+    "tickSize": 0.01,
+    "eodClose": false,
+    "tz": "America/New_York",
+    "allowUnprofitableRuleExit": false
+  }
+}

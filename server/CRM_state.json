@@ -1,0 +1,21 @@
+{
+  "version": 11,
+  "symbol": "CRM",
+  "mode": "long",
+  "equity": 10000,
+  "entryPrice": 243.04157079773685,
+  "shares": 707,
+  "tradeCounter": 0,
+  "pendingExitQty": 0,
+  "currentOcaGroup": "POS_CRM_1762872533964",
+  "params": {
+    "x": 2,
+    "y": 2,
+    "multiple": 1,
+    "bucketMins": 1,
+    "tickSize": 0.01,
+    "eodClose": false,
+    "tz": "America/New_York",
+    "allowUnprofitableRuleExit": false
+  }
+}
